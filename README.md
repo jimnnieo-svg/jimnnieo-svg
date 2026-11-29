@@ -18,6 +18,8 @@
 
 **발표 영상** · [FashionFit 캡스톤 최종 발표 (YouTube)](https://www.youtube.com/watch?v=6TrEPlsQ6sA)
 
+**데모 사이트** · [Fashion AI 웹 데모 (브라우저에서 바로 열림)](https://fashionai-desktop-20261123.exactparakeet1.chatgpt.site/) · [앱 시연 영상 (YouTube)](https://youtu.be/IPk-p2OFO0E)
+
 **[Fashion AI 상세 포트폴리오 · 26개 기능의 코드, 검증 결과와 면접 문답](https://github.com/jimnnieo-svg/jimnnieo-svg/blob/main/docs/fashion-ai.md)**
 
 ### 2. Campus Flow · 과제 마감 관리 웹앱
@@ -38,6 +40,8 @@
 
 - **P0-3**에서 취향에 따른 교차 추천과 공유 흐름을 구현했습니다. 저장된 JUnit 결과 8개에는 44건, 실패·오류 0건이 기록돼 있습니다. 실제 두 휴대폰의 Firebase 동기화는 이 결과의 검증 범위 밖입니다. [P0-3 검증 결과](https://github.com/jimnnieo-svg/couplereels-android/tree/82ee4e8f24f7696f681bce355e8aff35a274b24f/reports/p0-3)
 - **P0-8**에서는 로컬 두 프로필의 보관함을 분리하고, 직접 공유한 원본만 상대 화면에 전달하도록 했습니다. 캡션 분류는 키워드 규칙 기반이며 유사 콘텐츠 공급자는 미연결 상태입니다. [P0-8 구현 브랜치](https://github.com/jimnnieo-svg/couplereels-android/tree/feature/p0-8-library-20261119) · [공유 정책과 테스트 범위](https://github.com/jimnnieo-svg/couplereels-android/blob/4e465863ff08556467dc090af72d28d9980a1d4f/docs/P0-8-IMPLEMENTATION.txt)
+
+**소개 사이트** · [CoupleReels 소개 사이트 (브라우저에서 바로 열림)](https://couplereels-jimin.exactparakeet1.chatgpt.site/)
 
 **실제 구현 화면 · CoupleReels P0-8**
 
