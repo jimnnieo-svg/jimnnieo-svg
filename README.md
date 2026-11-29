@@ -41,7 +41,7 @@
 릴스를 저장할 때 원본을 상대에게 보여줄지 직접 정하도록 서비스와 UI/UX를 기획했습니다. 브랜드 콘셉트와 추천 방식을 정하고, AI 코딩 도구로 프로토타입과 APK를 제작했습니다.
 
 - **P0-3**에서 취향에 따른 교차 추천과 공유 흐름을 구현했습니다. 저장된 JUnit 결과 8개에는 44건, 실패·오류 0건이 기록돼 있습니다. 실제 두 휴대폰의 Firebase 동기화는 이 결과의 검증 범위 밖입니다. [P0-3 검증 결과](https://github.com/jimnnieo-svg/couplereels-android/tree/82ee4e8f24f7696f681bce355e8aff35a274b24f/reports/p0-3)
-- **P0-8**에서는 로컬 두 프로필의 보관함을 분리하고, 직접 공유한 원본만 상대 화면에 전달하도록 했습니다. 캡션 분류는 키워드 규칙 기반이며 유사 콘텐츠 공급자는 미연결 상태입니다. [P0-8 구현 브랜치](https://github.com/jimnnieo-svg/couplereels-android/tree/feature/p0-8-library-20261119) · [공유 정책과 테스트 범위](https://github.com/jimnnieo-svg/couplereels-android/blob/4e465863ff08556467dc090af72d28d9980a1d4f/docs/P0-8-IMPLEMENTATION.txt)
+- **P0-8**에서는 로컬 두 프로필의 보관함을 분리하고, 직접 공유한 원본만 상대 화면에 전달하도록 했습니다. 단위 테스트 77건(계측 2건)이 정의돼 있으며 실행 기록은 별도 관리 대상입니다. 캡션 분류는 키워드 규칙 기반이며 유사 콘텐츠 공급자는 미연결 상태입니다. [P0-8 구현 브랜치](https://github.com/jimnnieo-svg/couplereels-android/tree/feature/p0-8-library-20261119) · [공유 정책과 테스트 범위](https://github.com/jimnnieo-svg/couplereels-android/blob/4e465863ff08556467dc090af72d28d9980a1d4f/docs/P0-8-IMPLEMENTATION.txt)
 
 **소개 사이트** · [CoupleReels 소개 사이트 (브라우저에서 바로 열림)](https://couplereels-jimin.exactparakeet1.chatgpt.site/)
 
