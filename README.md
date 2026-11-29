@@ -18,7 +18,7 @@
 
 **발표 영상** · [FashionFit 캡스톤 최종 발표 (YouTube)](https://www.youtube.com/watch?v=6TrEPlsQ6sA)
 
-**데모 사이트** · [Fashion AI 웹 데모 (브라우저에서 바로 열림)](https://fashionai-desktop-20261123.exactparakeet1.chatgpt.site/) · [앱 시연 영상 (YouTube)](https://youtu.be/IPk-p2OFO0E)
+**Fashion AI 소개 사이트** · [Fashion AI 소개 사이트 (브라우저에서 바로 열림)](https://fashionai-desktop-20261123.exactparakeet1.chatgpt.site/) · [앱 시연 영상 (YouTube)](https://youtu.be/IPk-p2OFO0E)
 
 **[Fashion AI 상세 포트폴리오 · 26개 기능의 코드, 검증 결과와 면접 문답](https://github.com/jimnnieo-svg/jimnnieo-svg/blob/main/docs/fashion-ai.md)**
 
